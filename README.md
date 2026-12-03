@@ -10,6 +10,9 @@ Developed as my General Assembly Data Science capstone, the project was inspired
 
 Small handmade businesses often have limited time and resources to design products, create engaging content and understand how their social media posts might perform. Fluffy AI Studio brings these tasks together in a single Streamlit application.
 
+## Deployed App
+[https://capstonesecondd.streamlit.app/]
+
 ## Features
 
 | Feature | Description |
@@ -92,15 +95,6 @@ Engagement predictions are estimates, not guarantees of actual performance. Inst
 
 Future improvements include expanding the training dataset, improving model generalization, incorporating additional engagement metrics and further developing the design experience.
 
-## Acknowledgments
-
-- General Assembly — Data Science Immersive
-- Fluffy BH — inspiration and business context
-- CrochetPARADE — crochet visualization engine
-- OpenRouter — generative AI integration
-
 ## Author
 
-**Sara Dhaif** — Data Science and Business Analytics graduate
-
-[GitHub](https://github.com/saradhaif) · [Portfolio](https://saradhaif.github.io/)
+**Sara Dhaif**
